@@ -21,3 +21,17 @@ It is supposed to be made some configuration on "Info.plist" file of your projec
 pic2
 
 When all is done, you are ready to use our api! 
+
+
+# How to Use
+
+## Initialize GDApi
+
+```
+#import <GDApi/GDApi.h>
+// include GDApi.h as above to use on your implementation file (.m)
+```
+
+```
+
+```
