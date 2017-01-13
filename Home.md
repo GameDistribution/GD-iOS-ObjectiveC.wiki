@@ -128,7 +128,7 @@ There are two types ads which the developer can request for: Interstitial and ba
  */
 
 -(void) onBannerReceived:(GDAdDelegate*) sender withData:(NSData*) data{
-    NSDictionary *adData = (NSDictionary*) [NSKeyedUnarchiver unarchiveObjectWithData:data];
+    NSDictionary *receivedData = (NSDictionary*) [NSKeyedUnarchiver unarchiveObjectWithData:data];
     NSLog(@"Banner received!"); // handle data however you want
     /*
      * Received data keys: adType, width, height
@@ -138,7 +138,7 @@ There are two types ads which the developer can request for: Interstitial and ba
     NSLog(@"Banner closed!");
 }
 -(void) onBannerFailedToLoad:(GDAdDelegate*) sender withData:(NSData*) data{
-    NSDictionary *adData = (NSDictionary*) [NSKeyedUnarchiver unarchiveObjectWithData:data];
+    NSDictionary *errorData = (NSDictionary*) [NSKeyedUnarchiver unarchiveObjectWithData:data];
     NSLog(@"Banner failed to load!");
     /*
      * Error data keys: adType, error
