@@ -87,38 +87,6 @@ There are two types ads which the developer can request for: Interstitial and ba
 ![](http://www.gamedistribution.com/images/gd-air/air-and-5.PNG)
 
 
-## Other Methods 
-
-```
-* API sends how many times 'Play Button' is clicked. If you invoke 'play' many times, 
- * it increases 'PlayGame' counter and sends this counter value. 
-*/              
-  [GDLogger play];
-
-
-/**
- * API sends how many times 'CustomLog' that is called related to given by _key name. 
- * If you invoke 'customlog' many times, it increases 'CustomLog' counter and 
- * sends this counter value. 
- */     
- * @param   key        Your custom key it should be maximum 10 chars
- */     
- NSString* key =@"your key";
- [GDLogger customlog:key];
-
-/**
- * It closes Banner Ad
- */
- [GDLogger closeBanner];
-
-
-/**
- * Adds event listener 
- * Takes a param where you would like to listen api events. For example, in your viewcontroller , you can pass "self" as param.
- */
- [GDLogger addEventListener:self]
-```
-
 ## Events
 
 ```
@@ -144,6 +112,44 @@ There are two types ads which the developer can request for: Interstitial and ba
      * Error data keys: adType, error
      */
 }
+-(void) onBannerFailedToLoad:(GDAdDelegate*) sender withData:(NSData*) data{
+    NSDictionary *adData = (NSDictionary*) [NSKeyedUnarchiver unarchiveObjectWithData:data];
+    NSLog(@"Banner failed to load!");
+}
+-(void) onAPINotReady:(GDAdDelegate*) sender withData:(NSData*) data{
+    NSDictionary *adData = (NSDictionary*) [NSKeyedUnarchiver unarchiveObjectWithData:data];
+    NSLog(@"Api is not ready");    
+}
+-(void) onAPIReady:(GDAdDelegate*) sender{
+    NSLog(@"Api is ready.");
+}
+-(void) onPreloadFailed:(GDAdDelegate*) sender withData:(NSData*) data{
+    NSLog(@"onPreloadFailed");
+}
+-(void) onAdPreloaded:(GDAdDelegate*) sender{
+    NSLog(@"onAdPreloaded");
+}
+-(void) onPreloadedAdCompleted:(GDAdDelegate*) sender{
+    NSLog(@"onPreloadedAdCompleted");
+}
+
+* **onBannerReceived**: This event is fired when an ad is received. Also "adType" of data contains the type of ads loaded.
+
+* **onBannerStarted**: This event is fired when an ad starts to show up.
+
+* **onBannerClosed**: This event is fired when an ad is closed.
+
+* **onBannerFailed**: This event is fired when an ad is failed to load. Also, "message" of data contains why.
+
+* **onAPIReady**: This event means the api is ready to serve ads. You can invoke "showBanner".
+
+* **onAPINotReady**: When something goes wrong with the api, this event is invoked. Api is supposed to be init again.
+
+* **onPreloadFailed**: This event is fired when preloaded ad is failed to show. Also, "message" of data contains why.
+
+* **onPreloadedAdCompleted**: This event is fired when preloaded ad is closed.
+
+* **onAdPreloaded**: This event is fired when an ad is preloaded.
 
 
 ```
