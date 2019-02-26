@@ -12,22 +12,31 @@ GDApi_Framework is located on Github and availabe to download.
 
 You can find Google Mobile Ads SDK at the following link: https://firebase.google.com/docs/admob/ios/download
 
-## Include GDApi_Framework
+## Include GDApi_Framework + Google Mobile Ads SDK
 
-After downloading GDApi_Framework folder, to include it on your project workspace, you need to follow the steps below.
+After downloading the GDApi_Framework folder, to include it on your project workspace, you need to follow the steps below.
 
-* Right-click on your project name on XCode and select **"Add Files to Your Project"**. You can also drag and drop GDApi_Framework into project on Xcode.
+* Right-click on your project name on XCode
+* Select **"Add Files to Your Project"**.  
 
-**Do not forget to add Google Mobile Ads SDK** as well, otherwise it is not possible to receive Ads.
+Alternatively: _you can also drag and drop GDApi_Framework into your project workspace on Xcode._
+
+* **Do not forget** to add the 'Google Mobile Ads SDK' as well, otherwise it is won't be possible to receive Ads.
 
 ![](http://www.gamedistribution.com/images/gd-ios/ios-native-1.PNG)
 
 ## Allow App Transport Security
 
-Some configuration is needed on "Info.plist" file of your project. In Xcode
-* click info.plist, right click and select "Add Row". Name it as **"App Transport Security Settings"** and add key value. Key is **"Allow Arbitrary Loads"** and value is **"YES"**.
+Some configuration is needed on "Info.plist" file of your project. In Xcode:
+* Click info.plist
+* Right-click under the list and select "Add Row"
+* Name it as **App Transport Security Settings** (it should auto-fill) and add the following key-value pair:
 
-![](http://www.gamedistribution.com/images/gd-ios/ios-native-2.PNG)
+| App Transport Security Settings |     |
+|---------------------------------|-----|
+| Allow Arbitrary Loads           | YES |
+
+![](https://i.imgur.com/frLDEsl.png)
 
 
 When all is done, you are ready to use our api! 
