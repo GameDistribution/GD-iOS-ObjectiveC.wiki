@@ -10,7 +10,8 @@ There are two required files to use our GDApi:
 
 GDApi_Framework is located on Github and availabe to download. 
 
-You can find Google Mobile Ads SDK at the following link: https://firebase.google.com/docs/admob/ios/download
+You can find the Google Mobile Ads SDK at the following link: <a href="https://firebase.google.com/docs/admob/ios/download" target="_blank">Google Mobile Ads SDK</a>
+
 
 ## Include GDApi_Framework + Google Mobile Ads SDK
 
