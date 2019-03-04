@@ -1,4 +1,4 @@
-![](https://i.imgur.com/SLNs6hr.png)
+![](https://static.gamedistribution.com/wiki/SLNs6hr.png)
 # Integrate API
 
 ## Required files
@@ -37,7 +37,7 @@ Some configuration is needed on "Info.plist" file of your project. In Xcode:
 |---------------------------------|-----|
 | Allow Arbitrary Loads           | YES |
 
-![](https://i.imgur.com/frLDEsl.png)
+![](https://static.gamedistribution.com/wiki/frLDEsl.png)
 
 
 When all is done, you are ready to use our api! 
